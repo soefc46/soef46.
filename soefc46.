@@ -1,0 +1,34 @@
+Beste klant, 
+
+Hierbij de adviezen 
+1.	Switches
+2.	Firewall wan poort (internet poort) 
+3.	Windows Server
+
+
+ Inleiding
+Ik ga het over de verbeter punten hebben voor de switch, firewall, windows server,  die beter is voor het bedrijf voor nu en voor de toekomst zo zorg je ervoor dat de bedrijf beter en veiliger is en wat professioneel infrastructeer
+
+
+1.	Switch 
+We hebben een switch geïnstalleerd en geconfigureerd met 10 poorten. alleen voor in de toekomst als u bedrijf groter word is het handig om een extra switch erbij te doen, want dan heb je meer afdelingen nodig en zodat je afdelingen gescheiden houd en voor beveiliging is het beter omdat het makkerlijk beheerbaar is.
+
+2.	Firewall wan poort (internet poort)
+Voor de firewall hebben we 1 wan poort voor nu. mijn advies daarvoor is om sowieso extra 1 wan poort erbij te doen omdat het beter is voor het bedrijf. want als er een internet plat ligt van een provider kan hij automatisch overschakelen naar een ander provider. zo voorkom je dat je bedrijf plat ligt en dat je medewerkers niet meer kunnen internetten 
+
+              Windows Server
+Voor de Windows Server hebben we 5 policies aangemaakt. Mijn advies is om meer policies toe te voegen. Policies zijn regels die bepalen wat medewerkers wel en niet mogen doen op de computer. Zo kun je bijvoorbeeld bepaalde websites blokkeren die niet nodig zijn voor het werk of een risico vormen voor de veiligheid. Dit helpt om fouten en beveiligingsproblemen te voorkomen en zorgt ervoor dat de gegevens van de organisatie beter beschermd blijven.
+
+
+
+
+Samenvatting
+Voor de Windows Server is het handig om meer policies toe te voegen, omdat dit bijna geen extra kosten met zich meebrengt maar wel zorgt voor meer veiligheid en controle. Daarnaast maken de verbeteringen aan de switch en firewall het netwerk klaar voor de toekomst. Zo kan het bedrijf veiliger en stabieler werken zonder grote extra kosten.
+
+
+
+
+
+
+
+Yusuf 
